@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopMart Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            🛍 ShopMart
+        </div>
+
+        <p class="tagline">
+            Smart Shopping<br>
+            Better Living
+        </p>
+
+        <nav>
+            <a href="#" class="active">🏠 Dashboard</a>
+            <a href="#recentOrders">🛒 Orders</a>
+            <a href="#categoryPanel">📦 Products</a>
+            <a href="#cityPanel">👥 Customers</a>
+            <a href="#categoryPanel">🗂 Categories</a>
+            <a href="#">💳 Payments</a>
+            <a href="#reports">📊 Reports</a>
+            <a href="#">⚙ Settings</a>
+        </nav>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search dashboard..."
+            >
+
+            <div class="admin">
+                Welcome, Admin 👋
+            </div>
+
+        </header>
+
+
+        <!-- PAGE HEADING -->
+        <section class="heading">
+
+            <h1>Dashboard</h1>
+
+            <p>
+                Welcome to ShopMart Admin Panel
+            </p>
+
+        </section>
+
+
+        <!-- SUMMARY CARDS -->
+        <section class="cards">
+
+            <div class="card blue">
+
+                <div class="card-icon">👥</div>
+
+                <h3>Total Customers</h3>
+
+                <h2 id="customers">0</h2>
+
+            </div>
+
+
+            <div class="card green">
+
+                <div class="card-icon">📦</div>
+
+                <h3>Total Products</h3>
+
+                <h2 id="products">0</h2>
+
+            </div>
+
+
+            <div class="card orange">
+
+                <div class="card-icon">🛒</div>
+
+                <h3>Total Orders</h3>
+
+                <h2 id="orders">0</h2>
+
+            </div>
+
+
+            <div class="card purple">
+
+                <div class="card-icon">💰</div>
+
+                <h3>Total Sales</h3>
+
+                <h2 id="sales">₹0</h2>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHARTS -->
+        <section class="content-grid" id="reports">
+
+            <div class="panel" id="categoryPanel">
+
+                <h2>Products by Category</h2>
+
+                <div class="chart-container">
+                    <canvas id="categoryData"></canvas>
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+
+                <h2>Orders by Status</h2>
+
+                <div class="chart-container">
+                    <canvas id="orderData"></canvas>
+                </div>
+
+            </div>
+
+
+            <div class="panel" id="cityPanel">
+
+                <h2>Customers by City</h2>
+
+                <div class="chart-container">
+                    <canvas id="cityData"></canvas>
+                </div>
+
+            </div>
+
+
+            <!-- RECENT ORDERS -->
+            <div class="panel" id="recentOrders">
+
+                <h2>Recent Orders</h2>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="recentOrdersBody">
+
+                            <tr>
+                                <td colspan="3">Loading...</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            <p>© 2026 ShopMart. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
